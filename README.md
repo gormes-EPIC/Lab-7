@@ -1,6 +1,4 @@
-
-
-# Lab 7 
+# Writing Classes 2
 ## Part 1 
 
 In this part, you will create the class `Crypto` that has two methods, `encrypt` and `decrypt`. `encrypt` takes two arguments: a string representing a message to encrypt and an integer representing how many letters to shift the message to the right. For example, a shift of 7 would turn a into h, b into i, and c into j, etc. This method of encryption is also known as a Caesar cipher.  `decrpyt` also takes two arguments: a string representing a message to decrypt and an integer representing how many letters to shift the message to the left. For example, a shift of 7 would turn h into a, i into b, and j into c, etc. Both methods should return the message after it has been encrypted/decrypted. 
